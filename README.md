@@ -11,4 +11,6 @@ Each folder contains the deliverable (paper, model or deck) and the code or work
 
 Grades are on the Swiss scale (6 = maximum, 4 = pass).
 
+**Official transcript:** [00-transcript](00-transcript/HEC_Lausanne_BSc_Management_transcript.pdf), the UNIL degree certificate (BSc in Management, June 2026) and the official records for all three years, in French. Final-year average 5.00/6. Personal identifiers (date of birth, student number, address) are masked.
+
 Author: Hugo Waldmeier. Related work: [SAINHE](https://github.com/MUGIWARA95D/sainhe-v4), a financial-analysis platform built from primary filings.
